@@ -7,7 +7,7 @@ body {
     /* Soft plum */
     color: #2e4d2e;
     /* Dark green for readability */
-    line-height: 1.6;
+    line-height: 2.6;
 }
 
 /* Navigation Menu */
@@ -21,21 +21,21 @@ body {
 }
 
 .menu a {
-    color: white;
+    color: darkred;
     margin: 0 15px;
     font-weight: bold;
-    text-decoration: none;
+    text-decoration: aqua;
     transition: 0.3s;
 }
 
 .menu a:hover {
-    color: #aquamarine;
+    color: darkblue;
     text-decoration: underline;
 }
 
 /* Header */
 header {
-    background: linear-gradient(135deg, #daa520, #ffcc33);
+    background: linear-gradient(135deg, aquamarine, plum);
     /* Goldenrod gradient */
     color: white;
     text-align: center;
@@ -73,6 +73,7 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
+    background-color: #f4e1f7;
 }
 
 th,
