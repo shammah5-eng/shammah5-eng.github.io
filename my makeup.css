@@ -45,7 +45,7 @@ header {
 .profile-img {
     width: 180px;
     height: 180px;
-    border-radius: 50%;
+    border-radius: 80%;
     border: 5px solid white;
     object-fit: cover;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
@@ -86,4 +86,5 @@ td {
 th {
     background-color: #0011fe;
     color: white;
+
 }
